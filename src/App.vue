@@ -175,7 +175,7 @@ const clearHistory = () => {
 
 <template>
   <div class="container">
-    <header>Bunzi</header>
+    <header>Hashbros</header>
 
     <div class="chat-window" ref="messagesContainer">
       <div v-if="conversationHistory.length === 0" class="empty-state">
